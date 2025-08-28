@@ -1,7 +1,6 @@
 package com.javatechnology.springboot.employees.controller;
 
 
-import com.javatechnology.springboot.employees.dao.EmployeeDao;
 import com.javatechnology.springboot.employees.entity.Employee;
 import com.javatechnology.springboot.employees.request.EmployeeRequest;
 import com.javatechnology.springboot.employees.service.EmployeeService;
